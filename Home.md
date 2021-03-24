@@ -1,1 +1,2 @@
-Welcome to the lived-experience-site wiki!
+Welcome to the Lived Experience Project website wiki!
+
