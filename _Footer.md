@@ -1,1 +1,1 @@
-The Lived Experience Project | TerraLuna
+[The Lived Experience Project](https://discoverlexproject.org/) | [Terraluna Collaborative](https://www.terralunacollaborative.com/)
