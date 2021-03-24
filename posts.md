@@ -1,0 +1,32 @@
+Jekyll requires blog post files to be named according to the following format:
+
+`YEAR-MONTH-DAY-title.md`
+
+Where `YEAR` is a four-digit number, `MONTH` and `DAY` are both two-digit numbers. After that, include the necessary frontmatter. Take a look at the source for an existing post to get an idea about how it works.
+
+[[Categories]]
+
+[[Tags]]
+
+[[Pull quotes]]
+
+[[Table of Contents]]
+
+[[Galleries]]
+
+[[Audio Player]]
+
+[[Images]]
+
+[[Contributor Profiles]]
+
+[[Footnotes]]
+
+[[Video]]
+
+[[Summary]]
+
+[[Post terminator]]
+
+[[DocumentCloud]]
+

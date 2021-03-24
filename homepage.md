@@ -1,0 +1,1 @@
+Homepage 3-column widgets are edited in `pages/pages-root-folder/index.md` as frontmatter (widget1, 2, etc.)
